@@ -40,14 +40,18 @@ export interface SquarePayment {
 }
 
 async function callSquareCRM<T>(action: string, params: Record<string, unknown> = {}): Promise<T> {
-  const { data: { session } } = await supabase.auth.getSession();
-  
-  if (!session) {
+  let { data: { session } } = await supabase.auth.getSession();
+  if (session && session.expires_at && session.expires_at * 1000 < Date.now() + 30_000) {
+    const refreshed = await supabase.auth.refreshSession();
+    session = refreshed.data.session;
+  }
+  if (!session?.access_token) {
     throw new Error('Not authenticated');
   }
 
   const { data, error } = await supabase.functions.invoke('square-crm', {
     body: { action, ...params },
+    headers: { Authorization: `Bearer ${session.access_token}` },
   });
 
   if (error) {

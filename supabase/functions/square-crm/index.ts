@@ -79,7 +79,9 @@ Deno.serve(async (req) => {
     });
 
     // Get current user and check admin role
-    const { data: { user }, error: userError } = await supabase.auth.getUser();
+    const token = authHeader.replace(/^Bearer\s+/i, '');
+    const { data: claimsData, error: userError } = await supabase.auth.getClaims(token);
+    const user = claimsData?.claims?.sub ? { id: claimsData.claims.sub as string } : null;
     if (userError || !user) {
       console.error('Failed to get user:', userError);
       return new Response(
