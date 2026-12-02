@@ -14,7 +14,7 @@ const faqs = [
   },
   {
     question: "How do I book an appointment?",
-    answer: "You can book an appointment through our online booking system by clicking 'Book Now' on our website. You can also call us at 1-833-230-2933 or text 1-778-989-4357. We offer flexible scheduling including evenings and weekends.",
+    answer: "You can book an appointment through our online booking system by clicking 'Book Now' on our website. You can also call us at 1-778-989-4357 or text 1-778-989-4357. We offer flexible scheduling including evenings and weekends.",
   },
   {
     question: "What is your cancellation policy?",
@@ -38,7 +38,7 @@ const faqs = [
   },
   {
     question: "Do you offer emergency or same-day service?",
-    answer: "Yes! We offer rush service for an additional fee, subject to technician availability. Contact us directly at 1-833-230-2933 for emergency requests and we'll do our best to accommodate you.",
+    answer: "Yes! We offer rush service for an additional fee, subject to technician availability. Contact us directly at 1-778-989-4357 for emergency requests and we'll do our best to accommodate you.",
   },
   {
     question: "Are your technicians insured and certified?",

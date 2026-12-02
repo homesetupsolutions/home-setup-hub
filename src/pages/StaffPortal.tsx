@@ -429,7 +429,7 @@ const StaffPortal = () => {
         <footer className="border-t py-6 mt-auto">
           <div className="container mx-auto px-4">
             <p className="text-center text-sm text-muted-foreground">
-              Home Setup Solutions Staff Portal • Emergency: 1-833-230-2933 ext. 9
+              Home Setup Solutions Staff Portal • Emergency: 1-778-989-4357
             </p>
           </div>
         </footer>

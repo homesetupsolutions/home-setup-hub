@@ -200,7 +200,7 @@ export function ServiceAreaMap() {
             Special rates may apply for locations outside our primary service area.
           </p>
           <Button variant="outline" asChild>
-            <a href="tel:18332302933" className="gap-2">
+            <a href="tel:+17789894357" className="gap-2">
               <Phone className="w-4 h-4" />
               Call to Check Availability
             </a>

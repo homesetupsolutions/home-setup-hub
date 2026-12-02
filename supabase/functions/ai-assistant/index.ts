@@ -13,8 +13,7 @@ const BUSINESS_CONTEXT = `You are the ULTIMATE AI business partner for Home Setu
 ═══════════════════════════════════════
 - Company: Home Setup Solutions
 - Website: homesetupsolutions.ca
-- Phone: 1-833-230-2933 (toll-free)
-- Text: 1-587-899-HELP (4357)
+- Calls and texts: 1-778-989-4357 (778-989-HELP). Use this number for all business calls and texts; the toll-free line is retired.
 - Email: admin@homesetupsolutions.ca
 - Sister Brand: feelbass.vip (haptic VIP entertainment experiences)
 

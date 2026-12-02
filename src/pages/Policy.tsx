@@ -130,7 +130,7 @@ const Policy = () => {
                   </p>
                   <ul className="list-disc pl-6 space-y-2">
                     <li>Replying STOP to any of our text messages</li>
-                    <li>Calling us at 833-230-2933</li>
+                    <li>Calling us at 778-989-4357</li>
                     <li>Emailing admin@homesetupsolutions.ca</li>
                   </ul>
                   <p>
@@ -142,7 +142,7 @@ const Policy = () => {
                     For questions about our SMS policy or to update your preferences, contact:
                   </p>
                   <ul className="list-none pl-0 space-y-1">
-                    <li><strong className="text-foreground">Phone:</strong> 833-230-2933 (Toll Free)</li>
+                    <li><strong className="text-foreground">Phone:</strong> 778-989-4357</li>
                     <li><strong className="text-foreground">Text:</strong> 1-778-989-4357</li>
                     <li><strong className="text-foreground">Email:</strong> admin@homesetupsolutions.ca</li>
                   </ul>
@@ -198,10 +198,10 @@ const Policy = () => {
                 </p>
                 <div className="flex flex-wrap gap-4">
                   <a
-                    href="tel:8332302933"
+                    href="tel:+17789894357"
                     className="text-primary hover:underline font-medium"
                   >
-                    Call: 833-230-2933
+                    Call: 778-989-4357
                   </a>
                   <span className="text-muted-foreground">|</span>
                   <a

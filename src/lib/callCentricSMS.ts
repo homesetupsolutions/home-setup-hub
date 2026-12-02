@@ -1,3 +1,5 @@
+import { BUSINESS_PHONE_NUMBER } from "./businessContact";
+
 // Call Centric SMS Integration
 // This module handles SMS messaging through Call Centric's API
 
@@ -14,7 +16,7 @@ export interface SMSResponse {
 }
 
 // The texting number for Call Centric
-export const CALL_CENTRIC_SMS_NUMBER = '17789894357';
+export const CALL_CENTRIC_SMS_NUMBER = BUSINESS_PHONE_NUMBER;
 
 // Format phone number to E.164 format
 export function formatPhoneNumber(phone: string): string {
@@ -81,7 +83,7 @@ export async function sendAppointmentReminder(
     minute: '2-digit',
   });
 
-  const message = `Hi ${customerName}! This is a reminder of your ${serviceName} appointment on ${formattedDate} at ${formattedTime}. Reply CONFIRM to confirm or call 1-833-230-2933 to reschedule. - Home Setup Solutions`;
+  const message = `Hi ${customerName}! This is a reminder of your ${serviceName} appointment on ${formattedDate} at ${formattedTime}. Reply CONFIRM to confirm or call 1-778-989-4357 to reschedule. - Home Setup Solutions`;
 
   return sendSMS(to, message);
 }
@@ -103,7 +105,7 @@ export async function sendBookingConfirmation(
     minute: '2-digit',
   });
 
-  const message = `Hi ${customerName}! Your ${serviceName} appointment is confirmed for ${formattedDate} at ${formattedTime}. We'll send a reminder before your appointment. Questions? Call 1-833-230-2933. - Home Setup Solutions`;
+  const message = `Hi ${customerName}! Your ${serviceName} appointment is confirmed for ${formattedDate} at ${formattedTime}. We'll send a reminder before your appointment. Questions? Call 1-778-989-4357. - Home Setup Solutions`;
 
   return sendSMS(to, message);
 }
@@ -115,7 +117,7 @@ export async function sendOnTheWayNotification(
   technicianName: string,
   eta: number // minutes
 ): Promise<SMSResponse> {
-  const message = `Hi ${customerName}! ${technicianName} from Home Setup Solutions is on the way. ETA: ${eta} minutes. Call 1-833-230-2933 if you have any questions.`;
+  const message = `Hi ${customerName}! ${technicianName} from Home Setup Solutions is on the way. ETA: ${eta} minutes. Call 1-778-989-4357 if you have any questions.`;
 
   return sendSMS(to, message);
 }

@@ -220,9 +220,9 @@ export function IntegrationsPanel() {
             <div className="flex justify-between items-center p-3 bg-muted/50 rounded-lg">
               <div>
                 <p className="font-medium">Main Phone Line</p>
-                <p className="text-sm text-muted-foreground">Toll-free calls</p>
+                <p className="text-sm text-muted-foreground">Calls and texts</p>
               </div>
-              <p className="font-mono font-bold">1-833-230-2933</p>
+              <p className="font-mono font-bold">1-778-989-4357</p>
             </div>
             <div className="flex justify-between items-center p-3 bg-muted/50 rounded-lg">
               <div>

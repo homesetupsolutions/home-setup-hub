@@ -102,13 +102,13 @@ export function Footer() {
             <ul className="space-y-4">
               <li>
                 <a
-                  href="tel:18332302933"
+                  href="tel:+17789894357"
                   className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-all duration-300 group"
                 >
                   <div className="w-10 h-10 rounded-xl glass flex items-center justify-center group-hover:border-primary/40 transition-all duration-300">
                     <Phone className="w-5 h-5" />
                   </div>
-                  <span>1-833-230-2933</span>
+                  <span>1-778-989-4357</span>
                 </a>
               </li>
               <li>

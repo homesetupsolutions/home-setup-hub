@@ -6,7 +6,7 @@ const bannerItems = [
   { icon: Star, text: "5-Star Rated Service" },
   { icon: Zap, text: "Same Day Availability" },
   { icon: Gift, text: "Referral Rewards Available" },
-  { icon: Phone, text: "Call 1-833-230-2933" },
+  { icon: Phone, text: "Call 1-778-989-4357" },
   { icon: Clock, text: "Open 9AM-9PM (Closed Wednesdays)" },
 ];
 

@@ -53,7 +53,7 @@ Thank you for choosing Home Setup Solutions for your technology needs. This guid
 
 ## Contact Us
 
-- **Phone**: 833-230-2933
+- **Phone**: 778-989-4357
 - **Text**: Available for quick questions
 - **Website**: Use the contact form on our website
 - **Hours**: Monday - Saturday, 8am - 6pm

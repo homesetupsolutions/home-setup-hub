@@ -17,8 +17,8 @@ export function EmergencyButton() {
   const [showConfirm, setShowConfirm] = useState(false);
 
   const handleEmergencyCall = () => {
-    // Dial the toll-free number with extension 9
-    window.location.href = 'tel:18332302933,9';
+    // Dial the shared business call and text number
+    window.location.href = 'tel:+17789894357';
   };
 
   return (
@@ -48,7 +48,7 @@ export function EmergencyButton() {
               Emergency Call
             </AlertDialogTitle>
             <AlertDialogDescription>
-              This will call the emergency line at <strong>1-833-230-2933 ext. 9</strong>.
+              This will call the emergency line at <strong>1-778-989-4357</strong>.
               <br /><br />
               Only use this for urgent situations that require immediate supervisor assistance.
             </AlertDialogDescription>

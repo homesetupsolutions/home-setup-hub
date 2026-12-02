@@ -97,7 +97,7 @@ function getEmailTemplate(type: string, data: EmailRequest['data']): { subject: 
                   ${data?.price ? `<p style="margin: 0;"><strong>Price:</strong> $${safePrice}</p>` : ''}
                 </div>
                 <p style="font-size: 14px; color: #666;">
-                  If you need to reschedule or cancel, please call us at <a href="tel:8332302933" style="color: #f97316;">833-230-2933</a>.
+                  If you need to reschedule or cancel, please call us at <a href="tel:+17789894357" style="color: #f97316;">778-989-4357</a>.
                 </p>
               </div>
               <div style="background: #f8f9fa; padding: 20px; text-align: center; border-top: 1px solid #eee;">
@@ -139,7 +139,7 @@ function getEmailTemplate(type: string, data: EmailRequest['data']): { subject: 
                   ${safeAddress ? `<p style="margin: 0;"><strong>Address:</strong> ${safeAddress}</p>` : ''}
                 </div>
                 <p style="font-size: 14px; color: #666;">
-                  Need to reschedule? Call us at <a href="tel:8332302933" style="color: #3b82f6;">833-230-2933</a>.
+                  Need to reschedule? Call us at <a href="tel:+17789894357" style="color: #3b82f6;">778-989-4357</a>.
                 </p>
               </div>
               <div style="background: #f8f9fa; padding: 20px; text-align: center; border-top: 1px solid #eee;">

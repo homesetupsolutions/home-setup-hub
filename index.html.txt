@@ -791,7 +791,7 @@
             <ul class="contact-list">
               <li><strong style="color: var(--primary);">📍 Service Area:</strong><br/> Calgary, Alberta & nearby</li>
               <li><strong style="color: var(--primary);">⏰ Hours:</strong><br/> By appointment, including evenings & weekends</li>
-              <li><strong style="color: var(--primary);">📞 Phone:</strong><br/> <a href="tel:8332302933">833‑230‑2933</a></li>
+              <li><strong style="color: var(--primary);">📞 Phone:</strong><br/> <a href="tel:+17789894357">778‑989‑4357</a></li>
               <li><strong style="color: var(--primary);">📧 Email:</strong><br/> <a href="mailto:customerservice@homesetupsolutions.ca">customerservice@homesetupsolutions.ca</a></li>
             </ul>
             <a class="btn btn-primary" href="https://book.squareup.com/appointments/ygqnrdv6a907zu/location/LBJ4C01HMM5JH/services" target="_blank" rel="noopener" style="width: 100%;">

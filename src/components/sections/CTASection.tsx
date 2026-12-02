@@ -48,9 +48,9 @@ export function CTASection() {
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
               </Button>
             </a>
-            <a href="tel:18332302933">
+            <a href="tel:+17789894357">
               <Button variant="heroOutline" size="xl">
-                Call: 1-833-230-2933
+                Call: 1-778-989-4357
               </Button>
             </a>
           </div>

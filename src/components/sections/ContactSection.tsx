@@ -2,21 +2,22 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Phone, MessageSquare, Mail, Clock, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { BUSINESS_PHONE_DISPLAY, BUSINESS_CALL_HREF, BUSINESS_TEXT_HREF } from "@/lib/businessContact";
 
 const contactMethods = [
   {
     icon: Phone,
     title: "Call Us",
-    description: "Toll Free",
-    value: "1-833-230-2933",
-    href: "tel:18332302933",
+    description: "Call or Text",
+    value: BUSINESS_PHONE_DISPLAY,
+    href: BUSINESS_CALL_HREF,
   },
   {
     icon: MessageSquare,
     title: "Text Us",
     description: "Quick Response",
-    value: "1-778-989-4357",
-    href: "sms:17789894357",
+    value: BUSINESS_PHONE_DISPLAY,
+    href: BUSINESS_TEXT_HREF,
   },
   {
     icon: Mail,

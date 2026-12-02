@@ -70,11 +70,11 @@ export function Header() {
           {/* Contact Actions */}
           <div className="hidden md:flex items-center gap-3">
             <a
-              href="tel:18332302933"
+              href="tel:+17789894357"
               className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors duration-300 whitespace-nowrap"
             >
               <Phone className="w-4 h-4 shrink-0" />
-              <span>1-833-230-2933</span>
+              <span>1-778-989-4357</span>
             </a>
             
             {/* Login Buttons */}
@@ -147,11 +147,11 @@ export function Header() {
                 ))}
               <div className="pt-6 space-y-4">
                 <a
-                  href="tel:18332302933"
+                  href="tel:+17789894357"
                   className="flex items-center gap-3 px-4 py-3 text-muted-foreground hover:text-primary"
                 >
                   <Phone className="w-5 h-5" />
-                  <span>1-833-230-2933</span>
+                  <span>1-778-989-4357</span>
                 </a>
                 <a
                   href="sms:17789894357"

@@ -183,7 +183,7 @@ export function AppointmentConfirmation() {
 
     const date = format(new Date(appointment.scheduled_at), 'MMM d');
     const time = format(new Date(appointment.scheduled_at), 'h:mm a');
-    const message = `Hi ${appointment.customer_name?.split(' ')[0] || 'there'}! This is Home Setup Solutions confirming your ${appointment.service_name} appointment on ${date} at ${time}. Reply YES to confirm or call 1-833-230-2933 with any questions.`;
+    const message = `Hi ${appointment.customer_name?.split(' ')[0] || 'there'}! This is Home Setup Solutions confirming your ${appointment.service_name} appointment on ${date} at ${time}. Reply YES to confirm or call 1-778-989-4357 with any questions.`;
     
     // Open SMS link (would integrate with actual SMS service)
     window.open(`sms:${appointment.customer_phone}?body=${encodeURIComponent(message)}`, '_blank');

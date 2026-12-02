@@ -17,7 +17,7 @@ const ServiceArea = () => {
 
   const url = `${SITE}/service-areas/${city.slug}`;
   const title = `TV Mounting & Smart Home Installation in ${city.name}, BC | Home Setup Solutions`;
-  const description = `${city.intro} Book online 24/7 or call 1-833-230-2933.`;
+  const description = `${city.intro} Book online 24/7 or call 1-778-989-4357.`;
 
   const ldJson = {
     "@context": "https://schema.org",
@@ -86,9 +86,9 @@ const ServiceArea = () => {
                 </a>
               </Button>
               <Button asChild size="lg" variant="outline" className="gap-2">
-                <a href="tel:18332302933">
+                <a href="tel:+17789894357">
                   <Phone className="w-5 h-5" />
-                  Call 1-833-230-2933
+                  Call 1-778-989-4357
                 </a>
               </Button>
             </div>

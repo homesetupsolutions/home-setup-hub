@@ -205,7 +205,7 @@ export default function ReceptionPortal() {
                 <div className="flex flex-wrap items-center gap-6">
                   <div className="flex items-center gap-2">
                     <Phone className="h-4 w-4 text-primary" />
-                    <span className="text-sm font-medium">Main: 1-833-230-2933</span>
+                    <span className="text-sm font-medium">Main: 1-778-989-4357</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <MessageSquare className="h-4 w-4 text-primary" />
@@ -281,7 +281,7 @@ export default function ReceptionPortal() {
         <footer className="border-t py-6 mt-auto">
           <div className="container mx-auto px-4">
             <p className="text-center text-sm text-muted-foreground">
-              Home Setup Solutions Reception Portal • Main: 1-833-230-2933 • Text: 1-778-989-4357
+              Home Setup Solutions Reception Portal • Main: 1-778-989-4357 • Text: 1-778-989-4357
             </p>
           </div>
         </footer>
