@@ -1,6 +1,7 @@
 import { useState, useEffect, createContext, useContext, ReactNode } from 'react';
 import { User, Session } from '@supabase/supabase-js';
 import { supabase } from '@/integrations/supabase/client';
+import { resolveAuthRoles } from '@/lib/authRoles';
 
 interface SignUpMetadata {
   fullName?: string;
@@ -28,72 +29,64 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [isStaff, setIsStaff] = useState(false);
 
   useEffect(() => {
-    // Set up auth state listener FIRST
-    const { data: { subscription } } = supabase.auth.onAuthStateChange(
-      (event, session) => {
-        setSession(session);
-        setUser(session?.user ?? null);
-        setLoading(false);
+    let active = true;
+    let revision = 0;
 
-        // Defer role check with setTimeout to prevent deadlock
-        if (session?.user) {
-          setTimeout(() => {
-            checkRoles(session.user.id);
-          }, 0);
-        } else {
-          setIsAdmin(false);
-          setIsStaff(false);
+    const applySession = async (nextSession: Session | null) => {
+      const currentRevision = ++revision;
+      setLoading(true);
+      setSession(nextSession);
+      setUser(nextSession?.user ?? null);
+      setIsAdmin(false);
+      setIsStaff(false);
+
+      try {
+        if (nextSession?.user) {
+          const roles = await resolveAuthRoles(async (role) => {
+            const { data, error } = await supabase.rpc('has_role', {
+              _user_id: nextSession.user.id,
+              _role: role,
+            });
+            if (error) throw error;
+            return data === true;
+          });
+          if (!active || currentRevision !== revision) return;
+          setIsAdmin(roles.isAdmin);
+          setIsStaff(roles.isStaff);
         }
+      } catch (error) {
+        console.error('Error checking roles:', error);
+      } finally {
+        if (active && currentRevision === revision) setLoading(false);
+      }
+    };
+
+    // Defer work outside the auth callback to avoid holding the auth lock.
+    const { data: { subscription } } = supabase.auth.onAuthStateChange(
+      (_event, nextSession) => {
+        // Prevent protected pages from acting on stale roles immediately.
+        ++revision;
+        setLoading(true);
+        setTimeout(() => {
+          if (active) void applySession(nextSession);
+        }, 0);
       }
     );
 
-    // THEN check for existing session
+    const initialRevision = revision;
     supabase.auth.getSession().then(({ data: { session } }) => {
-      setSession(session);
-      setUser(session?.user ?? null);
-      setLoading(false);
-      
-      if (session?.user) {
-        checkRoles(session.user.id);
-      }
+      if (active && revision === initialRevision) void applySession(session);
+    }).catch((error) => {
+      console.error('Error loading session:', error);
+      if (active && revision === initialRevision) void applySession(null);
     });
 
-    return () => subscription.unsubscribe();
+    return () => {
+      active = false;
+      ++revision;
+      subscription.unsubscribe();
+    };
   }, []);
-
-  const checkRoles = async (userId: string) => {
-    try {
-      // Check admin role
-      const { data: adminData, error: adminError } = await supabase.rpc('has_role', {
-        _user_id: userId,
-        _role: 'admin'
-      });
-      
-      if (adminError) {
-        console.error('Error checking admin role:', adminError);
-        setIsAdmin(false);
-      } else {
-        setIsAdmin(!!adminData);
-      }
-
-      // Check staff role
-      const { data: staffData, error: staffError } = await supabase.rpc('has_role', {
-        _user_id: userId,
-        _role: 'staff'
-      });
-      
-      if (staffError) {
-        console.error('Error checking staff role:', staffError);
-        setIsStaff(false);
-      } else {
-        setIsStaff(!!staffData);
-      }
-    } catch (error) {
-      console.error('Error checking roles:', error);
-      setIsAdmin(false);
-      setIsStaff(false);
-    }
-  };
 
   const signIn = async (email: string, password: string) => {
     const { error } = await supabase.auth.signInWithPassword({
